@@ -1,0 +1,20 @@
+{
+  "job_id": "db29b70a",
+  "algorithm": "blast",
+  "seq_type": "protein",
+  "total_hits": 1,
+  "results": [
+    {
+      "gene_name": "yscB",
+      "protein_name": "Chaperone protein YscB",
+      "organism": "Yersinia enterocolitica",
+      "sequence": "MQNLLKNLATSLGRKPFVADKQGVYRLTIDKHLVMLTPHGSELVLRTPIDAPMLREGNNVNVTLLRSLMQQALAWAKRYPQTLVLDDCGQLVLEARLRLQELDTHGLQEVINKQLALLEHLIPQLTPFSVASRVGWN",
+      "subject_id": "yscB;YSCB_YEREN",
+      "identity_pct": 100.0,
+      "alignment_length": 137,
+      "query_coverage": 100.0,
+      "evalue": 2.92e-99,
+      "bit_score": 278.0
+    }
+  ]
+}

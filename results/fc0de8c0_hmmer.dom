@@ -1,0 +1,15 @@
+#                                                                            --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name           accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- ----- -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+yscI;YSCI_YERPS      -            115 query_fc0de8c0       -            115   3.1e-72  237.1   0.7   1   1   1.9e-75   3.5e-72  236.9   0.7     1   115     1   115     1   115 1.00 Yop proteins translocation protein I;Yersinia pseudotuberculosis serotype I (strain IP32953)
+pscI;PSCI_PSEAE      -            112 query_fc0de8c0       -            115   1.8e-25   87.0   0.1   1   1   1.1e-28     2e-25   86.9   0.1    11   113     9   110     2   112 0.93 Type III inner-rod protein PscI;Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)
+#
+# Program:         phmmer
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /root/autodl-tmp/virulence_portal/uploads/fc0de8c0.fa
+# Target file:     /root/autodl-tmp/Protein_virulence.fasta
+# Option settings: /root/tools/hmmer/bin/phmmer --domtblout /root/autodl-tmp/virulence_portal/results/fc0de8c0_hmmer.dom --noali --notextw -E 0.001 /root/autodl-tmp/virulence_portal/uploads/fc0de8c0.fa /root/autodl-tmp/Protein_virulence.fasta 
+# Current dir:     /root/autodl-tmp/virulence_portal
+# Date:            Mon Aug 17 12:02:14 2026
+# [ok]

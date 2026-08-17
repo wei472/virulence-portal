@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "virulence_prot_db",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "VirulenceDB_Human_Host_Proteins",
+  "number-of-letters": 1639885,
+  "number-of-sequences": 3639,
+  "last-updated": "2026-08-17T09:03:00",
+  "number-of-volumes": 1,
+  "bytes-total": 2601806,
+  "bytes-to-cache": 1672765,
+  "files": [
+    "virulence_prot_db.pdb",
+    "virulence_prot_db.phr",
+    "virulence_prot_db.pin",
+    "virulence_prot_db.pog",
+    "virulence_prot_db.pos",
+    "virulence_prot_db.pot",
+    "virulence_prot_db.psq",
+    "virulence_prot_db.ptf",
+    "virulence_prot_db.pto"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "job_id": "ce61d422",
+  "algorithm": "blast",
+  "seq_type": "protein",
+  "total_hits": 2,
+  "results": [
+    {
+      "gene_name": "yscI",
+      "protein_name": "Yop proteins translocation protein I",
+      "organism": "Yersinia pseudotuberculosis serotype I (strain IP32953)",
+      "sequence": "MPNIEIAQADEVIITTLEELGPAEPTTDQIMRFDAAMSEDTQGLGHSLLKEVSDIQKSFKTVKSDLHTKLAVSVDNPNDLMLMQWSLIRITIQEELIAKTAGRMSQNVETLSKGG",
+      "subject_id": "yscI;YSCI_YERPS",
+      "identity_pct": 100.0,
+      "alignment_length": 115,
+      "query_coverage": 100.0,
+      "evalue": 1.87e-82,
+      "bit_score": 234.0
+    },
+    {
+      "gene_name": "pscI",
+      "protein_name": "Type III inner-rod protein PscI",
+      "organism": "Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)",
+      "sequence": "MDISRMGAQAQITSLEELSGGPAGAAHVAEFERAMGGAGSLGGDLLSELGQIRERFSQAKQELQMELSTPGDDPNSLMQMQWSLMRITMQEELIAKTVGRMSQNVETLMKTQ",
+      "subject_id": "pscI;PSCI_PSEAE",
+      "identity_pct": 51.0,
+      "alignment_length": 100,
+      "query_coverage": 87.0,
+      "evalue": 5.67e-28,
+      "bit_score": 96.3
+    }
+  ]
+}

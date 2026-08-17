@@ -1,0 +1,27 @@
+#                                                                                 --- full sequence --- -------------- this domain -------------   hmm coord   ali coord   env coord
+# target name        accession   tlen query name                accession   qlen   E-value  score  bias   #  of  c-Evalue  i-Evalue  score  bias  from    to  from    to  from    to  acc description of target
+#------------------- ---------- -----      -------------------- ---------- ----- --------- ------ ----- --- --- --------- --------- ------ ----- ----- ----- ----- ----- ----- ----- ---- ---------------------
+zurA;ZURA_LISMO      -            257 query_4973d348_translated -            123   1.2e-52  174.7   0.3   1   1   5.8e-55   1.9e-52  174.1   0.3    16   123   147   257   141   257 0.93 Zinc uptake system ATP-binding protein ZurA;Listeria monocytogenes serovar 1/2a (strain ATCC BAA-679 / EGD-e)
+znuC;ZNUC_SALTY      -            268 query_4973d348_translated -            123     3e-10   38.3   0.0   1   1   1.8e-12   5.9e-10   37.3   0.0    17    89   145   220   141   229 0.85 Zinc import ATP-binding protein ZnuC;Salmonella typhimurium (strain LT2 / SGSC1412 / ATCC 700720)
+gsiA;GSIA_SHIDS      -            623 query_4973d348_translated -            123   5.9e-08   30.9   0.4   1   2   2.3e-06   0.00076   17.7   0.0    16    74   175   235   170   259 0.82 Glutathione import ATP-binding protein GsiA;Shigella dysenteriae serotype 1 (strain Sd197)
+gsiA;GSIA_SHIDS      -            623 query_4973d348_translated -            123   5.9e-08   30.9   0.4   2   2   0.00041      0.13   10.4   0.1    17    80   471   536   468   587 0.69 Glutathione import ATP-binding protein GsiA;Shigella dysenteriae serotype 1 (strain Sd197)
+yheS;YHES_ECOLI      -            637 query_4973d348_translated -            123   1.5e-06   26.4   0.4   1   2    0.0012      0.41    8.9   0.0    19   107   159   245   155   255 0.70 Probable ATP-binding protein YheS;Escherichia coli (strain K12)
+yheS;YHES_ECOLI      -            637 query_4973d348_translated -            123   1.5e-06   26.4   0.4   2   2   1.5e-05    0.0048   15.1   0.1    20   102   441   524   435   540 0.72 Probable ATP-binding protein YheS;Escherichia coli (strain K12)
+HI_0361;Y361_HAEIN   -            306 query_4973d348_translated -            123   3.2e-06   25.3   0.0   1   1   1.7e-08   5.6e-06   24.5   0.0    16    92   150   228   141   250 0.82 Probable iron transport system ATP-binding protein HI_0361;Haemophilus influenzae (strain ATCC 51907 / DSM 11121 / KW20 / Rd)
+znuC;ZNUC_BRUME      -            298 query_4973d348_translated -            123   3.2e-06   25.3   0.0   1   1   2.1e-08   6.9e-06   24.2   0.0    18    91   141   217   137   238 0.86 Zinc import ATP-binding protein ZnuC;Brucella melitensis biotype 1 (strain ATCC 23456 / CCUG 17765 / NCTC 10094 / 16M)
+znuC;ZNUC_BRUAB      -            298 query_4973d348_translated -            123   6.2e-06   24.4   0.0   1   1     4e-08   1.3e-05   23.3   0.0    18    91   141   217   137   238 0.86 Zinc import ATP-binding protein ZnuC;Brucella abortus biovar 1 (strain 9-941)
+braF;BRAF_PSEAE      -            255 query_4973d348_translated -            123   2.9e-05   22.2   0.0   1   1   2.1e-07   7.1e-05   21.0   0.0    18    90   162   238   157   244 0.77 High-affinity branched-chain amino acid transport ATP-binding protein BraF;Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 14847 / LMG 12228 / 1C / PRS 101 / PAO1)
+metN;METN_HAEI8      -            345 query_4973d348_translated -            123   3.7e-05   21.9   0.0   1   1   2.9e-07   9.5e-05   20.6   0.0    17    89   148   224   144   242 0.74 Methionine import ATP-binding protein MetN;Haemophilus influenzae (strain 86-028NP)
+troB;TROB_TREPA      -            266 query_4973d348_translated -            123   0.00045   18.4   0.0   1   1   2.2e-06   0.00073   17.7   0.0    16    90   150   226   141   239 0.84 Zinc transport system ATP-binding protein TroB;Treponema pallidum (strain DSM 117211 / Nichols)
+gbuA;GBUA_LISM4      -            397 query_4973d348_translated -            123   0.00058   18.0   0.1   1   2   1.4e-05    0.0046   15.1   0.0    17   103   171   261   167   272 0.73 Glycine betaine/carnitine transport ATP-binding protein GbuA;Listeria monocytogenes serotype 1/2a (strain 10403S)
+gbuA;GBUA_LISM4      -            397 query_4973d348_translated -            123   0.00058   18.0   0.1   2   2      0.47   1.6e+02    0.6   0.0    13    40   267   294   257   340 0.74 Glycine betaine/carnitine transport ATP-binding protein GbuA;Listeria monocytogenes serotype 1/2a (strain 10403S)
+#
+# Program:         phmmer
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      /root/autodl-tmp/virulence_portal/uploads/4973d348_translated.fa
+# Target file:     /root/autodl-tmp/Protein_virulence.fasta
+# Option settings: /root/tools/hmmer/bin/phmmer --domtblout /root/autodl-tmp/virulence_portal/results/4973d348_hmmer.dom --noali --notextw -E 0.001 /root/autodl-tmp/virulence_portal/uploads/4973d348_translated.fa /root/autodl-tmp/Protein_virulence.fasta 
+# Current dir:     /root/autodl-tmp/virulence_portal
+# Date:            Mon Aug 17 11:52:06 2026
+# [ok]
